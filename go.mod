@@ -6,7 +6,7 @@ require (
 	github.com/fealsamh/go-utils v0.2.6
 	github.com/google/jsonschema-go v0.4.4
 	github.com/stretchr/testify v1.12.1
-	google.golang.org/genai v1.84.0
+	google.golang.org/genai v1.85.0
 )
 
 require (
